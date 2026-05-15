@@ -1,0 +1,1 @@
+ten package ogolnie jest zrobiony z nudów i niczemu nie służy + nic jeszcze nie jest w nim zrobione 
